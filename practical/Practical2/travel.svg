@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Snowy Himalayan mountains above a green valley">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#78b9e6"/><stop offset="1" stop-color="#eaf6ff"/></linearGradient><linearGradient id="hill" x2="0" y2="1"><stop stop-color="#65956b"/><stop offset="1" stop-color="#234e43"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h800v480H0z"/><circle cx="650" cy="86" r="38" fill="#fff1c2"/>
+<path fill="#8098ad" d="M0 290 130 115 235 245 390 35 555 260 680 100 800 270V480H0Z"/>
+<path fill="#f4f9ff" d="m130 115-65 88 65-22 42 15zm260-80-108 157 70-36 38 31 34-42 72 48zm290 65-75 96 75-31 49 26z"/>
+<path fill="#52758a" d="M0 315 190 200 340 340 510 208 800 320V480H0Z"/>
+<path fill="url(#hill)" d="M0 290Q180 280 350 410Q590 245 800 300V480H0Z"/>
+<path fill="#87c8d9" d="M410 343Q330 390 430 414T510 480H300Q390 445 350 423T410 343Z"/>
+<g fill="#204c40"><path d="M30 320l-24 65h17l-23 42h60l-23-42h17z"/><path d="M85 345l-24 65h17l-23 42h60l-23-42h17z"/><path d="M145 370l-24 65h17l-23 42h60l-23-42h17z"/><path d="M210 320l-24 65h17l-23 42h60l-23-42h17z"/><path d="M600 345l-24 65h17l-23 42h60l-23-42h17z"/><path d="M655 370l-24 65h17l-23 42h60l-23-42h17z"/><path d="M710 320l-24 65h17l-23 42h60l-23-42h17z"/><path d="M765 345l-24 65h17l-23 42h60l-23-42h17z"/></g></svg>
