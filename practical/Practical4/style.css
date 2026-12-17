@@ -1,0 +1,44 @@
+
+body {
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+header {
+    background-color: lightblue;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: orange;
+}
+
+p {
+    color: black;
+}
+
+main {
+    background-color: white;
+    padding: 20px;
+}
+
+.highlight {
+    color: brown;
+    font-weight: bold;
+}
+
+#special {
+    color: navy;
+}
+
+#inline-example {
+    color: purple;
+}
+
+footer {
+    background-color: lightblue;
+    text-align: center;
+    padding: 10px;
+}

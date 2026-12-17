@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model and Units</title>
+
+    <style>
+        html {
+            font-size: 16px;
+        }
+
+        body {
+            background-color: lightgray;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Text Formatting */
+        h1 {
+            color: darkblue;
+            text-align: center;
+            text-decoration: underline;
+        }
+
+        p {
+            color: black;
+            font-size: 18px;
+            font-style: italic;
+            line-height: 1.5;
+        }
+
+        /* CSS Box Model */
+        .box {
+            width: 250px;
+            background-color: lightblue;
+            border: 5px solid darkblue;
+            padding: 20px;
+            margin: 30px;
+        }
+
+        /* CSS Units */
+        .pixel {
+            font-size: 20px;
+            background-color: lightgreen;
+            padding: 10px;
+        }
+
+        .em {
+            font-size: 2em;
+            background-color: lightpink;
+            padding: 10px;
+        }
+
+        .rem {
+            font-size: 1.5rem;
+            background-color: lightyellow;
+            padding: 10px;
+        }
+
+        .percent {
+            width: 50%;
+            background-color: orange;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Formatting and Box Model</h1>
+
+    <p>This paragraph demonstrates CSS text formatting.</p>
+
+    <h2>CSS Box Model</h2>
+
+    <div class="box">
+        This box contains content, padding, border and margin.
+    </div>
+
+    <h2>Different CSS Units</h2>
+
+    <div class="pixel">Font size using 20px</div>
+    <br>
+
+    <div class="em">Font size using 2em</div>
+    <br>
+
+    <div class="rem">Font size using 1.5rem</div>
+    <br>
+
+    <div class="percent">Width using 50%</div>
+
+</body>
+</html>

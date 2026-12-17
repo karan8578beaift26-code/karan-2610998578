@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Effects and Animation</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightgray;
+            text-align: center;
+        }
+
+        /* Pseudo-classes */
+        button {
+            background-color: blue;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: green;
+            transform: scale(1.1);
+        }
+
+        button:active {
+            background-color: red;
+            transform: scale(0.9);
+        }
+
+        a {
+            color: blue;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        /* Pseudo-elements */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* CSS Animation */
+        .box {
+            width: 150px;
+            height: 150px;
+            background-color: purple;
+            margin: 30px auto;
+            animation: fade 2s infinite alternate;
+        }
+
+        @keyframes fade {
+            from {
+                opacity: 1;
+            }
+
+            to {
+                opacity: 0.2;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Effects and Animation</h1>
+
+    <h2>Pseudo-Classes</h2>
+
+    <button>Hover or Click Me</button>
+
+    <br><br>
+
+    <a href="https://www.google.com">Visit Google</a>
+
+    <h2>Pseudo-Elements</h2>
+
+    <p>Stars are added using CSS pseudo-elements.</p>
+
+    <h2>CSS Animation</h2>
+
+    <div class="box"></div>
+
+</body>
+</html>

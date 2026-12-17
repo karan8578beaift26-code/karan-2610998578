@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Navigation Bar</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navigation Bar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: darkblue;
+            padding: 15px;
+            color: white;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .links a:hover {
+            color: yellow;
+        }
+
+        /* Responsive Container */
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 20px auto;
+            text-align: center;
+        }
+
+        /* Mobile Screen */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .links {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        /* Desktop Screen */
+        @media (min-width: 601px) {
+            nav {
+                flex-direction: row;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">My Website</div>
+
+        <div class="links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1 id="home">Welcome to My Website</h1>
+        <p>This is a responsive webpage using Flexbox.</p>
+
+        <h2 id="about">About Us</h2>
+        <p>We are learning responsive web design.</p>
+
+        <h2 id="services">Services</h2>
+        <p>Web Design and Development.</p>
+
+        <h2 id="contact">Contact Us</h2>
+        <p>Thank you for visiting our website.</p>
+    </main>
+
+</body>
+</html>
